@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+weather.db
+weather.db-shm
+weather.db-wal
+*.log
+.git/
+.venv/
